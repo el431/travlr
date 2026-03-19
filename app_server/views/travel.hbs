@@ -1,0 +1,16 @@
+<main>
+    <h2>{{heading}}</h2>
+
+    <section class="trip-list">
+        {{#each trips}}
+        <article class="trip-card">
+            <img src="/{{image}}" alt="{{name}}">
+            <h3>{{name}}</h3>
+            <p><strong>Length:</strong> {{length}}</p>
+            <p><strong>Resort:</strong> {{resort}}</p>
+            <p><strong>Price:</strong> {{perPerson}}</p>
+            <p>{{description}}</p>
+        </article>
+        {{/each}}
+    </section>
+</main>

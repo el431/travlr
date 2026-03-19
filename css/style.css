@@ -1,0 +1,43 @@
+/* Website template by freewebsitetemplates.com */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header, footer {
+    background-color: #003366;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+main {
+    padding: 20px;
+}
+
+.trip-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.trip-card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 300px;
+    border-radius: 8px;
+    background: #f9f9f9;
+}
+
+    .trip-card img {
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+    }
